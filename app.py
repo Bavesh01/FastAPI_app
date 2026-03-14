@@ -126,7 +126,7 @@ def create_user(payload: UserCreateModel = Body(...),
 if __name__ == "__main__":
     port = int(os.getenv("PORT", 5603))
 
-    uvicorn.run("6_Authentication:app", 
+    uvicorn.run("app:app", 
                 host="0.0.0.0", 
                 port=port, 
                 reload=True)
